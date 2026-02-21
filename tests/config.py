@@ -1,0 +1,1 @@
+BASE_URL = "https://petstore.swagger.rv-school.ru/api/v3"
